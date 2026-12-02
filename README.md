@@ -356,7 +356,7 @@ import android.support.annotation.Nullable; // <--- Add this line if not already
 ```
 
 
-### Side-note
+### Side note
 
 If your app already includes `react-native-locale-detector` or `react-native-vector-icons`, you must exclude them from the `react-native-jitsi-meet` project implementation with the following code (even if you're app uses autolinking with RN > 0.60):
 
